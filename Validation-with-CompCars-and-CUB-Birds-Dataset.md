@@ -1,1 +1,1 @@
-Page
+Once you have trained on the self-supervised task, you can validate on the CUB birds and CompCars datasets. You do this by transferring the learned convolution weights to a more standardized network.
